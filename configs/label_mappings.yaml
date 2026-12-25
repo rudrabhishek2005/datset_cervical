@@ -1,0 +1,87 @@
+# Verified label mappings to the 8 target Bethesda-aligned classes.
+# Target class order is fixed across training, evaluation, sorting, and the Streamlit app.
+
+target_classes:
+  - NILM
+  - ASC-US
+  - LSIL
+  - ASC-H
+  - HSIL
+  - SCC
+  - Glandular
+  - Other
+
+# Extra output-only routing buckets (never predicted directly by the classifier)
+routing_buckets:
+  - Uncertain
+  - Needs_cropping
+
+# Classes considered clinically abnormal for safety reporting (abnormal predicted as NILM)
+abnormal_classes:
+  - ASC-US
+  - LSIL
+  - ASC-H
+  - HSIL
+  - SCC
+  - Glandular
+
+# HiCervix (40,229 cells, 29 hierarchical classes; 27 named in public hierarchy_names.csv)
+# Source: https://github.com/Scu-sen/HiCervix (version2023/hierarchy_names.csv)
+# Zenodo: https://zenodo.org/records/11081816 (restricted; request access required)
+hicervix:
+  Normal: NILM
+  ECC: NILM         # Endocervical cell (benign)
+  RPC: NILM         # Repair cell (benign reactive)
+  MPC: NILM         # Metaplasia cell (benign)
+  Atrophy: NILM     # Atrophic benign changes
+  PG: NILM          # FLAGGED: Pseudokoilocytes by glycogen (benign look-alike)
+  EMC: Other        # FLAGGED: Endometrial cell (ambiguous: benign <45y, flagged >=45y)
+  HCG: Other        # FLAGGED: Hyperchromatic crowded groups (can be benign or HSIL/AGC)
+  ASC-US: ASC-US
+  LSIL: LSIL
+  ASC-H: ASC-H
+  HSIL: HSIL
+  SCC: SCC
+  AGC: Glandular
+  AGC-NOS: Glandular
+  AGC-FN: Glandular
+  AGC-ECC-NOS: Glandular
+  AGC-EMC-NOS: Glandular
+  ADC: Glandular
+  ADC-ECC: Glandular
+  ADC-EMC: Glandular
+  Organisms: Other  # FLAGGED: TBS lists organisms under NILM; mapped to Other for separation
+  FUNGI: Other
+  ACTINO: Other
+  TRI: Other
+  HSV: Other
+  CC: Other
+
+# SIPaKMeD (4,049 isolated single-cell crops from 966 cluster images, 5 classes)
+# Source: https://www.cs.uoi.gr/~marina/sipakmed.html
+sipakmed:
+  Superficial-Intermediate: NILM
+  Parabasal: NILM
+  Metaplastic: NILM
+  Koilocytotic: LSIL    # FLAGGED: HPV/koilocytotic morphology, standard LSIL mapping
+  Dyskeratotic: HSIL    # FLAGGED: common convention; groups abnormal dyskeratotic cells
+
+# Herlev (917 single-cell images, 7 classes)
+# Source: https://mde-lab.aegean.gr/index.php/downloads/ (smear2005.zip)
+herlev:
+  normal_superficiel: NILM
+  normal_intermediate: NILM
+  normal_columnar: NILM           # Benign columnar/endocervical epithelium
+  light_dysplastic: LSIL          # Mild squamous dysplasia (CIN1)
+  moderate_dysplastic: HSIL       # Moderate squamous dysplasia (CIN2)
+  severe_dysplastic: HSIL         # Severe squamous dysplasia (CIN3)
+  carcinoma_in_situ: HSIL         # FLAGGED: Bethesda classifies CIS as HSIL (not invasive SCC)
+
+  # Human-readable aliases (in case extracted folders use full names)
+  "Superficial squamous epithelial": NILM
+  "Intermediate squamous epithelial": NILM
+  "Columnar epithelial": NILM
+  "Mild squamous non-keratinizing dysplasia": LSIL
+  "Moderate squamous non-keratinizing dysplasia": HSIL
+  "Severe squamous non-keratinizing dysplasia": HSIL
+  "Squamous cell carcinoma in situ intermediate": HSIL

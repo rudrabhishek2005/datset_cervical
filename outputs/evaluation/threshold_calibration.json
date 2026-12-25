@@ -1,0 +1,94 @@
+{
+  "model_name": "efficientnet_b0",
+  "model_label": "EfficientNet-B0",
+  "recommended_threshold": 0.85,
+  "val_coverage": 0.8321,
+  "val_accepted_accuracy": 0.9035,
+  "target_accepted_accuracy": 0.9,
+  "curve": [
+    {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.8686,
+      "sent_to_uncertain": 0
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.8686,
+      "sent_to_uncertain": 0
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.8686,
+      "sent_to_uncertain": 0
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.8686,
+      "sent_to_uncertain": 0
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9927,
+      "accepted_accuracy": 0.8676,
+      "sent_to_uncertain": 1
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9854,
+      "accepted_accuracy": 0.8667,
+      "sent_to_uncertain": 2
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9416,
+      "accepted_accuracy": 0.8682,
+      "sent_to_uncertain": 8
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9124,
+      "accepted_accuracy": 0.88,
+      "sent_to_uncertain": 12
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.8978,
+      "accepted_accuracy": 0.8862,
+      "sent_to_uncertain": 14
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.8832,
+      "accepted_accuracy": 0.8843,
+      "sent_to_uncertain": 16
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.8686,
+      "accepted_accuracy": 0.8992,
+      "sent_to_uncertain": 18
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.8321,
+      "accepted_accuracy": 0.9035,
+      "sent_to_uncertain": 23
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.7299,
+      "accepted_accuracy": 0.9,
+      "sent_to_uncertain": 37
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.5766,
+      "accepted_accuracy": 0.9241,
+      "sent_to_uncertain": 58
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "best_model": "efficientnet_b0",
+  "best_model_label": "EfficientNet-B0",
+  "models": [
+    {
+      "model_name": "convnext_tiny",
+      "model_label": "ConvNeXt-Tiny",
+      "checkpoint_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\outputs\\models\\convnext_tiny_best.pt",
+      "active_classes": [
+        "NILM",
+        "LSIL",
+        "HSIL"
+      ],
+      "test_accuracy": 0.9058,
+      "test_macro_f1": 0.8935,
+      "classification_report": {
+        "NILM": {
+          "precision": 1.0,
+          "recall": 0.918918918918919,
+          "f1-score": 0.9577464788732394,
+          "support": 37.0
+        },
+        "LSIL": {
+          "precision": 0.84,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.8076923076923077,
+          "support": 27.0
+        },
+        "HSIL": {
+          "precision": 0.8860759493670886,
+          "recall": 0.9459459459459459,
+          "f1-score": 0.9150326797385621,
+          "support": 74.0
+        },
+        "accuracy": 0.9057971014492754,
+        "macro avg": {
+          "precision": 0.9086919831223628,
+          "recall": 0.8808808808808809,
+          "f1-score": 0.8934904887680363,
+          "support": 138.0
+        },
+        "weighted avg": {
+          "precision": 0.9076059438635112,
+          "recall": 0.9057971014492754,
+          "f1-score": 0.9054835530917084,
+          "support": 138.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          34,
+          0,
+          3
+        ],
+        [
+          0,
+          21,
+          6
+        ],
+        [
+          0,
+          4,
+          70
+        ]
+      ],
+      "confusion_matrix_plot": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\outputs\\evaluation\\confusion_matrix_convnext_tiny.png",
+      "safety_audit": {
+        "total_abnormal_samples": 101,
+        "abnormal_predicted_as_nilm_count": 0,
+        "abnormal_predicted_as_nilm_rate": 0.0,
+        "abnormal_sensitivity": 1.0,
+        "examples": []
+      },
+      "threshold_calibration": {
+        "recommended_threshold": 0.95,
+        "val_coverage": 0.6788,
+        "val_accepted_accuracy": 0.914,
+        "target_accepted_accuracy": 0.9,
+        "curve": [
+          {
+            "threshold": 0.3,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8467,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.35,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8467,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8467,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.45,
+            "coverage": 0.9927,
+            "accepted_accuracy": 0.8456,
+            "sent_to_uncertain": 1
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.9927,
+            "accepted_accuracy": 0.8456,
+            "sent_to_uncertain": 1
+          },
+          {
+            "threshold": 0.55,
+            "coverage": 0.9708,
+            "accepted_accuracy": 0.8571,
+            "sent_to_uncertain": 4
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.9489,
+            "accepted_accuracy": 0.8615,
+            "sent_to_uncertain": 7
+          },
+          {
+            "threshold": 0.65,
+            "coverage": 0.9197,
+            "accepted_accuracy": 0.873,
+            "sent_to_uncertain": 11
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.9124,
+            "accepted_accuracy": 0.872,
+            "sent_to_uncertain": 12
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.8905,
+            "accepted_accuracy": 0.877,
+            "sent_to_uncertain": 15
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.8686,
+            "accepted_accuracy": 0.8824,
+            "sent_to_uncertain": 18
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.8321,
+            "accepted_accuracy": 0.8947,
+            "sent_to_uncertain": 23
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.7737,
+            "accepted_accuracy": 0.8962,
+            "sent_to_uncertain": 31
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.6788,
+            "accepted_accuracy": 0.914,
+            "sent_to_uncertain": 44
+          }
+        ]
+      }
+    },
+    {
+      "model_name": "efficientnet_b0",
+      "model_label": "EfficientNet-B0",
+      "checkpoint_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\outputs\\models\\efficientnet_b0_best.pt",
+      "active_classes": [
+        "NILM",
+        "LSIL",
+        "HSIL"
+      ],
+      "test_accuracy": 0.913,
+      "test_macro_f1": 0.9039,
+      "classification_report": {
+        "NILM": {
+          "precision": 0.9487179487179487,
+          "recall": 1.0,
+          "f1-score": 0.9736842105263158,
+          "support": 37.0
+        },
+        "LSIL": {
+          "precision": 0.7931034482758621,
+          "recall": 0.8518518518518519,
+          "f1-score": 0.8214285714285714,
+          "support": 27.0
+        },
+        "HSIL": {
+          "precision": 0.9428571428571428,
+          "recall": 0.8918918918918919,
+          "f1-score": 0.9166666666666666,
+          "support": 74.0
+        },
+        "accuracy": 0.9130434782608695,
+        "macro avg": {
+          "precision": 0.8948928466169845,
+          "recall": 0.9145812479145813,
+          "f1-score": 0.9039264828738512,
+          "support": 138.0
+        },
+        "weighted avg": {
+          "precision": 0.9151288824452243,
+          "recall": 0.9130434782608695,
+          "f1-score": 0.9133204387781046,
+          "support": 138.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          37,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          4
+        ],
+        [
+          2,
+          6,
+          66
+        ]
+      ],
+      "confusion_matrix_plot": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\outputs\\evaluation\\confusion_matrix_efficientnet_b0.png",
+      "safety_audit": {
+        "total_abnormal_samples": 101,
+        "abnormal_predicted_as_nilm_count": 2,
+        "abnormal_predicted_as_nilm_rate": 0.0198,
+        "abnormal_sensitivity": 0.9802,
+        "examples": [
+          {
+            "filename": "153831027-153831045-003.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.8959,
+            "original_label": "carcinoma_in_situ"
+          },
+          {
+            "filename": "153915634-153915665-001.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.8978,
+            "original_label": "severe_dysplastic"
+          }
+        ]
+      },
+      "threshold_calibration": {
+        "recommended_threshold": 0.85,
+        "val_coverage": 0.8321,
+        "val_accepted_accuracy": 0.9035,
+        "target_accepted_accuracy": 0.9,
+        "curve": [
+          {
+            "threshold": 0.3,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8686,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.35,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8686,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8686,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.45,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8686,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.9927,
+            "accepted_accuracy": 0.8676,
+            "sent_to_uncertain": 1
+          },
+          {
+            "threshold": 0.55,
+            "coverage": 0.9854,
+            "accepted_accuracy": 0.8667,
+            "sent_to_uncertain": 2
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.9416,
+            "accepted_accuracy": 0.8682,
+            "sent_to_uncertain": 8
+          },
+          {
+            "threshold": 0.65,
+            "coverage": 0.9124,
+            "accepted_accuracy": 0.88,
+            "sent_to_uncertain": 12
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.8978,
+            "accepted_accuracy": 0.8862,
+            "sent_to_uncertain": 14
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.8832,
+            "accepted_accuracy": 0.8843,
+            "sent_to_uncertain": 16
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.8686,
+            "accepted_accuracy": 0.8992,
+            "sent_to_uncertain": 18
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.8321,
+            "accepted_accuracy": 0.9035,
+            "sent_to_uncertain": 23
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.7299,
+            "accepted_accuracy": 0.9,
+            "sent_to_uncertain": 37
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.5766,
+            "accepted_accuracy": 0.9241,
+            "sent_to_uncertain": 58
+          }
+        ]
+      }
+    },
+    {
+      "model_name": "resnet50",
+      "model_label": "ResNet-50",
+      "checkpoint_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\outputs\\models\\resnet50_best.pt",
+      "active_classes": [
+        "NILM",
+        "LSIL",
+        "HSIL"
+      ],
+      "test_accuracy": 0.8768,
+      "test_macro_f1": 0.873,
+      "classification_report": {
+        "NILM": {
+          "precision": 0.8536585365853658,
+          "recall": 0.9459459459459459,
+          "f1-score": 0.8974358974358975,
+          "support": 37.0
+        },
+        "LSIL": {
+          "precision": 0.8,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8421052631578947,
+          "support": 27.0
+        },
+        "HSIL": {
+          "precision": 0.9253731343283582,
+          "recall": 0.8378378378378378,
+          "f1-score": 0.8794326241134752,
+          "support": 74.0
+        },
+        "accuracy": 0.8768115942028986,
+        "macro avg": {
+          "precision": 0.8596772236379081,
+          "recall": 0.8908908908908909,
+          "f1-score": 0.872991261569089,
+          "support": 138.0
+        },
+        "weighted avg": {
+          "precision": 0.8816157811156308,
+          "recall": 0.8768115942028986,
+          "f1-score": 0.8769564093825256,
+          "support": 138.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          0,
+          2
+        ],
+        [
+          0,
+          24,
+          3
+        ],
+        [
+          6,
+          6,
+          62
+        ]
+      ],
+      "confusion_matrix_plot": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\outputs\\evaluation\\confusion_matrix_resnet50.png",
+      "safety_audit": {
+        "total_abnormal_samples": 101,
+        "abnormal_predicted_as_nilm_count": 6,
+        "abnormal_predicted_as_nilm_rate": 0.0594,
+        "abnormal_sensitivity": 0.9406,
+        "examples": [
+          {
+            "filename": "149062593-149062608-001.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.728,
+            "original_label": "moderate_dysplastic"
+          },
+          {
+            "filename": "149098972-149099015-002.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.6389,
+            "original_label": "moderate_dysplastic"
+          },
+          {
+            "filename": "149058170-149058218-002.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.5569,
+            "original_label": "severe_dysplastic"
+          },
+          {
+            "filename": "149317204-149317230-003.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.7178,
+            "original_label": "severe_dysplastic"
+          },
+          {
+            "filename": "153827595-153827611-001.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.6543,
+            "original_label": "severe_dysplastic"
+          },
+          {
+            "filename": "153828877-153828890-002.BMP",
+            "true_class": "HSIL",
+            "predicted_class": "NILM",
+            "confidence": 0.7285,
+            "original_label": "severe_dysplastic"
+          }
+        ]
+      },
+      "threshold_calibration": {
+        "recommended_threshold": 0.95,
+        "val_coverage": 0.5109,
+        "val_accepted_accuracy": 0.9,
+        "target_accepted_accuracy": 0.9,
+        "curve": [
+          {
+            "threshold": 0.3,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8394,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.35,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8394,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8394,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.45,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8394,
+            "sent_to_uncertain": 0
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.9927,
+            "accepted_accuracy": 0.8382,
+            "sent_to_uncertain": 1
+          },
+          {
+            "threshold": 0.55,
+            "coverage": 0.9708,
+            "accepted_accuracy": 0.8346,
+            "sent_to_uncertain": 4
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.9489,
+            "accepted_accuracy": 0.8385,
+            "sent_to_uncertain": 7
+          },
+          {
+            "threshold": 0.65,
+            "coverage": 0.9343,
+            "accepted_accuracy": 0.8438,
+            "sent_to_uncertain": 9
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.8832,
+            "accepted_accuracy": 0.8512,
+            "sent_to_uncertain": 16
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.8467,
+            "accepted_accuracy": 0.8534,
+            "sent_to_uncertain": 21
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.8248,
+            "accepted_accuracy": 0.8584,
+            "sent_to_uncertain": 24
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.7737,
+            "accepted_accuracy": 0.8585,
+            "sent_to_uncertain": 31
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.708,
+            "accepted_accuracy": 0.866,
+            "sent_to_uncertain": 40
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.5109,
+            "accepted_accuracy": 0.9,
+            "sent_to_uncertain": 67
+          }
+        ]
+      }
+    }
+  ]
+}

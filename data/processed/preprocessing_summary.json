@@ -1,0 +1,47 @@
+{
+  "datasets": [
+    "herlev"
+  ],
+  "external_dataset": null,
+  "total_scanned": 917,
+  "corrupted_removed": 0,
+  "duplicates_removed": 2,
+  "total_clean": 915,
+  "split_counts": {
+    "train": 640,
+    "test": 138,
+    "val": 137
+  },
+  "class_counts_by_split": {
+    "test": {
+      "HSIL": 74,
+      "LSIL": 27,
+      "NILM": 37
+    },
+    "train": {
+      "HSIL": 344,
+      "LSIL": 127,
+      "NILM": 169
+    },
+    "val": {
+      "HSIL": 73,
+      "LSIL": 28,
+      "NILM": 36
+    }
+  },
+  "original_label_counts": {
+    "severe_dysplastic": 196,
+    "light_dysplastic": 182,
+    "carcinoma_in_situ": 149,
+    "moderate_dysplastic": 146,
+    "normal_columnar": 98,
+    "normal_superficiel": 74,
+    "normal_intermediate": 70
+  },
+  "target_label_counts": {
+    "HSIL": 491,
+    "NILM": 242,
+    "LSIL": 182
+  },
+  "imagehash_used": true
+}

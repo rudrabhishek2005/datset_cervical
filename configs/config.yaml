@@ -1,0 +1,62 @@
+project:
+  name: "Cervical Cytology Single-Cell Classifier"
+  seed: 42
+  disclaimer: "RESEARCH TOOL ONLY — NOT FOR CLINICAL DIAGNOSIS OR PATIENT CARE."
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  models_dir: "outputs/models"
+  evaluation_dir: "outputs/evaluation"
+  sorted_output_dir: "sorted_output"
+  label_mappings: "configs/label_mappings.yaml"
+
+preprocessing:
+  image_size: 224
+  pad_fill: "border_median"   # 'border_median' or 'white' or 'black'
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+  phash_threshold: 4          # Hamming distance <= threshold treated as near-duplicate
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  supported_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"]
+
+augmentation:
+  horizontal_flip_p: 0.5
+  vertical_flip_p: 0.5
+  rotation_degrees: 20
+  brightness: 0.12
+  contrast: 0.12
+  saturation: 0.10
+  hue: 0.02
+
+training:
+  # Models compared in transfer learning benchmark
+  models:
+    - name: "efficientnet_b0"
+      label: "EfficientNet-B0"
+    - name: "resnet50"
+      label: "ResNet-50"
+    - name: "convnext_tiny"
+      label: "ConvNeXt-Tiny"
+  epochs: 15
+  batch_size: 32
+  num_workers: 2
+  learning_rate: 3.0e-4
+  weight_decay: 1.0e-4
+  label_smoothing: 0.05
+  early_stopping_patience: 5
+  use_amp: true
+  use_weighted_sampler: true
+  use_class_weights: true
+  dropout: 0.3
+
+evaluation:
+  # Default fallback confidence threshold if calibration JSON is not yet generated
+  default_confidence_threshold: 0.65
+  # Target minimum accuracy on accepted (non-Uncertain) predictions when tuning threshold
+  target_accepted_accuracy: 0.90
+  # Multi-cell heuristic: if image max dimension and aspect/blob density exceed limits -> Needs_cropping
+  single_cell_max_dim: 1200
+  min_cell_area_ratio: 0.02
