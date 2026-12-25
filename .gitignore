@@ -7,10 +7,8 @@ venv/
 env/
 .env
 
-# Raw & Processed Datasets (re-download via src/download_datasets.py)
+# Raw Datasets (re-download via src/download_datasets.py; keep processed CSVs & reports)
 data/raw/
-data/processed/corrupted_files.csv
-data/processed/duplicates.csv
 
 # Runtime Sorting Outputs & Temp Archives
 sorted_output/
@@ -18,12 +16,8 @@ sorted_output/
 .DS_Store
 Thumbs.db
 
-# Ignore large model checkpoints (>90 MB) if Git LFS is not used
-outputs/models/resnet50_best.pt
-outputs/models/convnext_tiny_best.pt
-
-# Keep small winning model (efficientnet_b0_best.pt ~15.6 MB) & evaluation plots/JSONs
-!outputs/models/efficientnet_b0_best.pt
+# All 3 trained models are tracked (large checkpoints via Git LFS)
+!outputs/models/*.pt
 !outputs/evaluation/*
 
 # Streamlit local secrets
