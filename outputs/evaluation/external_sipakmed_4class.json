@@ -1,0 +1,80 @@
+{
+  "num_samples": 3236,
+  "models": [
+    {
+      "model_label": "ConvNeXt-Tiny",
+      "external_accuracy": 0.5253,
+      "external_macro_f1": 0.3791,
+      "safety_audit": {
+        "total_abnormal_samples": 825,
+        "abnormal_predicted_as_nilm_count": 150,
+        "abnormal_predicted_as_nilm_rate": 0.1818,
+        "abnormal_sensitivity": 0.8182
+      },
+      "per_class": {
+        "NILM": {
+          "precision": 0.8983739837398373,
+          "recall": 0.5499792617171299,
+          "f1-score": 0.6822742474916388,
+          "support": 2411.0
+        },
+        "LSIL": {
+          "precision": 0.45665445665445664,
+          "recall": 0.4533333333333333,
+          "f1-score": 0.45498783454987834,
+          "support": 825.0
+        }
+      }
+    },
+    {
+      "model_label": "EfficientNet-B0",
+      "external_accuracy": 0.4079,
+      "external_macro_f1": 0.3222,
+      "safety_audit": {
+        "total_abnormal_samples": 825,
+        "abnormal_predicted_as_nilm_count": 87,
+        "abnormal_predicted_as_nilm_rate": 0.1055,
+        "abnormal_sensitivity": 0.8945
+      },
+      "per_class": {
+        "NILM": {
+          "precision": 0.9248055315471045,
+          "recall": 0.4437992534218167,
+          "f1-score": 0.5997757847533632,
+          "support": 2411.0
+        },
+        "LSIL": {
+          "precision": 0.4646840148698885,
+          "recall": 0.30303030303030304,
+          "f1-score": 0.36683785766691124,
+          "support": 825.0
+        }
+      }
+    },
+    {
+      "model_label": "ResNet-50",
+      "external_accuracy": 0.4339,
+      "external_macro_f1": 0.3297,
+      "safety_audit": {
+        "total_abnormal_samples": 825,
+        "abnormal_predicted_as_nilm_count": 71,
+        "abnormal_predicted_as_nilm_rate": 0.0861,
+        "abnormal_sensitivity": 0.9139
+      },
+      "per_class": {
+        "NILM": {
+          "precision": 0.9371681415929204,
+          "recall": 0.43923683119037743,
+          "f1-score": 0.5981361197401864,
+          "support": 2411.0
+        },
+        "LSIL": {
+          "precision": 0.3670212765957447,
+          "recall": 0.41818181818181815,
+          "f1-score": 0.3909348441926346,
+          "support": 825.0
+        }
+      }
+    }
+  ]
+}

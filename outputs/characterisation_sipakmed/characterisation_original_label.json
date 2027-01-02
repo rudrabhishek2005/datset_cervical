@@ -1,0 +1,168 @@
+{
+  "manifest": "data/processed/sipakmed_available_manifest.csv",
+  "checkpoint": "outputs/models/efficientnet_b0_best.pt",
+  "model_label": "EfficientNet-B0",
+  "label_column": "original_label",
+  "num_samples": 3236,
+  "classes": [
+    "Koilocytotic",
+    "Metaplastic",
+    "Parabasal",
+    "Superficial-Intermediate"
+  ],
+  "representative_medoids": {
+    "Koilocytotic": {
+      "filename": "123_05.bmp",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\sipakmed\\extracted\\im_Koilocytotic\\CROPPED\\123_05.bmp",
+      "target_label": "LSIL"
+    },
+    "Metaplastic": {
+      "filename": "069_02.bmp",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\sipakmed\\extracted\\im_Metaplastic\\CROPPED\\069_02.bmp",
+      "target_label": "NILM"
+    },
+    "Parabasal": {
+      "filename": "026_02.bmp",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\sipakmed\\extracted\\im_Parabasal\\CROPPED\\026_02.bmp",
+      "target_label": "NILM"
+    },
+    "Superficial-Intermediate": {
+      "filename": "023_01.bmp",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\sipakmed\\extracted\\im_Superficial-Intermediate\\CROPPED\\023_01.bmp",
+      "target_label": "NILM"
+    }
+  },
+  "cosine_similarity_matrix": {
+    "classes": [
+      "Koilocytotic",
+      "Metaplastic",
+      "Parabasal",
+      "Superficial-Intermediate"
+    ],
+    "matrix": [
+      [
+        0.4189999997615814,
+        0.39410001039505005,
+        0.3149000108242035,
+        0.18860000371932983
+      ],
+      [
+        0.39410001039505005,
+        0.4334999918937683,
+        0.36410000920295715,
+        0.2125999927520752
+      ],
+      [
+        0.3149000108242035,
+        0.36410000920295715,
+        0.4657999873161316,
+        0.21549999713897705
+      ],
+      [
+        0.18860000371932983,
+        0.2125999927520752,
+        0.21549999713897705,
+        0.5537999868392944
+      ]
+    ]
+  },
+  "separability_metrics": {
+    "silhouette_cosine": 0.1524,
+    "davies_bouldin": 4.2876,
+    "calinski_harabasz": 287.53,
+    "mean_intra_class_cosine_dist": 0.3164,
+    "mean_inter_centroid_cosine_dist": 0.3847,
+    "per_class_intra_dist": {
+      "Koilocytotic": 0.3521,
+      "Metaplastic": 0.341,
+      "Parabasal": 0.317,
+      "Superficial-Intermediate": 0.2555
+    }
+  },
+  "statistical_tests": {
+    "width": {
+      "kruskal_H": 1612.9043,
+      "kruskal_p": 0.0,
+      "anova_F": 1441.4378,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "height": {
+      "kruskal_H": 1715.1547,
+      "kruskal_p": 0.0,
+      "anova_F": 1810.6496,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "aspect_ratio": {
+      "kruskal_H": 39.7231,
+      "kruskal_p": 1.22e-08,
+      "anova_F": 16.5839,
+      "anova_p": 1.083e-10,
+      "significant_p_lt_0_001": true
+    },
+    "mean_r": {
+      "kruskal_H": 1084.5402,
+      "kruskal_p": 8.223e-235,
+      "anova_F": 596.4295,
+      "anova_p": 1.665e-308,
+      "significant_p_lt_0_001": true
+    },
+    "mean_g": {
+      "kruskal_H": 360.6682,
+      "kruskal_p": 7.304e-78,
+      "anova_F": 128.974,
+      "anova_p": 6.518e-79,
+      "significant_p_lt_0_001": true
+    },
+    "mean_b": {
+      "kruskal_H": 680.3119,
+      "kruskal_p": 3.9e-147,
+      "anova_F": 282.5308,
+      "anova_p": 7.33e-163,
+      "significant_p_lt_0_001": true
+    },
+    "intensity_std": {
+      "kruskal_H": 1391.0602,
+      "kruskal_p": 2.565e-301,
+      "anova_F": 699.5613,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "dark_area_ratio": {
+      "kruskal_H": 840.0948,
+      "kruskal_p": 8.717e-182,
+      "anova_F": 356.9098,
+      "anova_p": 3.392e-200,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC1": {
+      "kruskal_H": 1801.0496,
+      "kruskal_p": 0.0,
+      "anova_F": 3107.9366,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC2": {
+      "kruskal_H": 1806.4354,
+      "kruskal_p": 0.0,
+      "anova_F": 1580.2403,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC3": {
+      "kruskal_H": 127.8241,
+      "kruskal_p": 1.592e-27,
+      "anova_F": 49.1133,
+      "anova_p": 4.93e-31,
+      "significant_p_lt_0_001": true
+    }
+  },
+  "cluster_meta": {
+    "pca_explained_variance_ratio": [
+      0.1995,
+      0.0762
+    ],
+    "umap_available": false
+  }
+}

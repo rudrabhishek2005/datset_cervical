@@ -1,0 +1,231 @@
+{
+  "manifest": "data/processed/manifest.csv",
+  "checkpoint": "outputs/models/efficientnet_b0_best.pt",
+  "model_label": "EfficientNet-B0",
+  "label_column": "original_label",
+  "num_samples": 915,
+  "classes": [
+    "carcinoma_in_situ",
+    "light_dysplastic",
+    "moderate_dysplastic",
+    "normal_columnar",
+    "normal_intermediate",
+    "normal_superficiel",
+    "severe_dysplastic"
+  ],
+  "representative_medoids": {
+    "carcinoma_in_situ": {
+      "filename": "149187049-149187090-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\carcinoma_in_situ\\149187049-149187090-001.BMP",
+      "target_label": "HSIL"
+    },
+    "light_dysplastic": {
+      "filename": "153697097-153697106-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\light_dysplastic\\153697097-153697106-001.BMP",
+      "target_label": "LSIL"
+    },
+    "moderate_dysplastic": {
+      "filename": "149014929-149015008-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\moderate_dysplastic\\149014929-149015008-001.BMP",
+      "target_label": "HSIL"
+    },
+    "normal_columnar": {
+      "filename": "157185433-157185508-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\normal_columnar\\157185433-157185508-001.BMP",
+      "target_label": "NILM"
+    },
+    "normal_intermediate": {
+      "filename": "157223549-157223570-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\normal_intermediate\\157223549-157223570-001.BMP",
+      "target_label": "NILM"
+    },
+    "normal_superficiel": {
+      "filename": "157224458-157224483-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\normal_superficiel\\157224458-157224483-001.BMP",
+      "target_label": "NILM"
+    },
+    "severe_dysplastic": {
+      "filename": "153915634-153915665-002.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\severe_dysplastic\\153915634-153915665-002.BMP",
+      "target_label": "HSIL"
+    }
+  },
+  "cosine_similarity_matrix": {
+    "classes": [
+      "carcinoma_in_situ",
+      "light_dysplastic",
+      "moderate_dysplastic",
+      "normal_columnar",
+      "normal_intermediate",
+      "normal_superficiel",
+      "severe_dysplastic"
+    ],
+    "matrix": [
+      [
+        0.5214999914169312,
+        0.09520000219345093,
+        0.3856000006198883,
+        0.15700000524520874,
+        -0.056299999356269836,
+        -0.03909999877214432,
+        0.46480000019073486
+      ],
+      [
+        0.09520000219345093,
+        0.5196999907493591,
+        0.2549000084400177,
+        0.029400000348687172,
+        0.02500000037252903,
+        -0.0,
+        0.12710000574588776
+      ],
+      [
+        0.3856000006198883,
+        0.2549000084400177,
+        0.39559999108314514,
+        0.13369999825954437,
+        -0.01769999973475933,
+        -0.016300000250339508,
+        0.3799999952316284
+      ],
+      [
+        0.15700000524520874,
+        0.029400000348687172,
+        0.13369999825954437,
+        0.5284000039100647,
+        0.21529999375343323,
+        0.19709999859333038,
+        0.20880000293254852
+      ],
+      [
+        -0.056299999356269836,
+        0.02500000037252903,
+        -0.01769999973475933,
+        0.21529999375343323,
+        0.7003999948501587,
+        0.6735000014305115,
+        -0.020600000396370888
+      ],
+      [
+        -0.03909999877214432,
+        -0.0,
+        -0.016300000250339508,
+        0.19709999859333038,
+        0.6735000014305115,
+        0.7473000288009644,
+        -0.008999999612569809
+      ],
+      [
+        0.46480000019073486,
+        0.12710000574588776,
+        0.3799999952316284,
+        0.20880000293254852,
+        -0.020600000396370888,
+        -0.008999999612569809,
+        0.44589999318122864
+      ]
+    ]
+  },
+  "separability_metrics": {
+    "silhouette_cosine": 0.1221,
+    "davies_bouldin": 4.1395,
+    "calinski_harabasz": 93.58,
+    "mean_intra_class_cosine_dist": 0.2592,
+    "mean_inter_centroid_cosine_dist": 0.7082,
+    "per_class_intra_dist": {
+      "carcinoma_in_situ": 0.2756,
+      "light_dysplastic": 0.2773,
+      "moderate_dysplastic": 0.3677,
+      "normal_columnar": 0.2698,
+      "normal_intermediate": 0.1605,
+      "normal_superficiel": 0.1336,
+      "severe_dysplastic": 0.3302
+    }
+  },
+  "statistical_tests": {
+    "width": {
+      "kruskal_H": 570.7714,
+      "kruskal_p": 4.693e-120,
+      "anova_F": 279.1182,
+      "anova_p": 3.384e-202,
+      "significant_p_lt_0_001": true
+    },
+    "height": {
+      "kruskal_H": 555.8987,
+      "kruskal_p": 7.554e-117,
+      "anova_F": 378.5117,
+      "anova_p": 4.48e-243,
+      "significant_p_lt_0_001": true
+    },
+    "aspect_ratio": {
+      "kruskal_H": 13.5796,
+      "kruskal_p": 0.0347,
+      "anova_F": 2.2071,
+      "anova_p": 0.04032,
+      "significant_p_lt_0_001": false
+    },
+    "mean_r": {
+      "kruskal_H": 136.0265,
+      "kruskal_p": 6.905e-27,
+      "anova_F": 21.2964,
+      "anova_p": 1.785e-23,
+      "significant_p_lt_0_001": true
+    },
+    "mean_g": {
+      "kruskal_H": 67.162,
+      "kruskal_p": 1.559e-12,
+      "anova_F": 10.0049,
+      "anova_p": 1.017e-10,
+      "significant_p_lt_0_001": true
+    },
+    "mean_b": {
+      "kruskal_H": 33.9268,
+      "kruskal_p": 6.95e-06,
+      "anova_F": 5.8719,
+      "anova_p": 5.057e-06,
+      "significant_p_lt_0_001": true
+    },
+    "intensity_std": {
+      "kruskal_H": 120.2525,
+      "kruskal_p": 1.442e-23,
+      "anova_F": 22.9122,
+      "anova_p": 2.946e-25,
+      "significant_p_lt_0_001": true
+    },
+    "dark_area_ratio": {
+      "kruskal_H": 126.4832,
+      "kruskal_p": 7.067e-25,
+      "anova_F": 24.3696,
+      "anova_p": 7.457e-27,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC1": {
+      "kruskal_H": 734.3411,
+      "kruskal_p": 2.349e-155,
+      "anova_F": 1335.2215,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC2": {
+      "kruskal_H": 632.7266,
+      "kruskal_p": 2.029e-133,
+      "anova_F": 668.3491,
+      "anova_p": 0.0,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC3": {
+      "kruskal_H": 502.144,
+      "kruskal_p": 2.903e-105,
+      "anova_F": 352.8861,
+      "anova_p": 2.558e-233,
+      "significant_p_lt_0_001": true
+    }
+  },
+  "cluster_meta": {
+    "pca_explained_variance_ratio": [
+      0.212,
+      0.1561
+    ],
+    "umap_available": false
+  }
+}

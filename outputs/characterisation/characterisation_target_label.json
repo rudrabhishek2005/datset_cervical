@@ -1,0 +1,151 @@
+{
+  "manifest": "data/processed/manifest.csv",
+  "checkpoint": "outputs/models/efficientnet_b0_best.pt",
+  "model_label": "EfficientNet-B0",
+  "label_column": "target_label",
+  "num_samples": 915,
+  "classes": [
+    "HSIL",
+    "LSIL",
+    "NILM"
+  ],
+  "representative_medoids": {
+    "HSIL": {
+      "filename": "149187049-149187090-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\carcinoma_in_situ\\149187049-149187090-001.BMP",
+      "target_label": "HSIL"
+    },
+    "LSIL": {
+      "filename": "153697097-153697106-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\light_dysplastic\\153697097-153697106-001.BMP",
+      "target_label": "LSIL"
+    },
+    "NILM": {
+      "filename": "157183332-157183361-001.BMP",
+      "image_path": "C:\\Users\\rudra\\Desktop\\Final year project\\dataset choosing projects\\data\\raw\\herlev\\extracted\\smear2005\\New database pictures\\normal_superficiel\\157183332-157183361-001.BMP",
+      "target_label": "NILM"
+    }
+  },
+  "cosine_similarity_matrix": {
+    "classes": [
+      "HSIL",
+      "LSIL",
+      "NILM"
+    ],
+    "matrix": [
+      [
+        0.42640000581741333,
+        0.15539999306201935,
+        0.054099999368190765
+      ],
+      [
+        0.15539999306201935,
+        0.5196999907493591,
+        0.019099999219179153
+      ],
+      [
+        0.054099999368190765,
+        0.019099999219179153,
+        0.4325999915599823
+      ]
+    ]
+  },
+  "separability_metrics": {
+    "silhouette_cosine": 0.3341,
+    "davies_bouldin": 1.7696,
+    "calinski_harabasz": 184.85,
+    "mean_intra_class_cosine_dist": 0.3213,
+    "mean_inter_centroid_cosine_dist": 0.8352,
+    "per_class_intra_dist": {
+      "HSIL": 0.3461,
+      "LSIL": 0.2773,
+      "NILM": 0.3405
+    }
+  },
+  "statistical_tests": {
+    "width": {
+      "kruskal_H": 271.091,
+      "kruskal_p": 1.359e-59,
+      "anova_F": 201.5122,
+      "anova_p": 3.341e-73,
+      "significant_p_lt_0_001": true
+    },
+    "height": {
+      "kruskal_H": 237.3551,
+      "kruskal_p": 2.877e-52,
+      "anova_F": 215.2485,
+      "anova_p": 2.686e-77,
+      "significant_p_lt_0_001": true
+    },
+    "aspect_ratio": {
+      "kruskal_H": 10.774,
+      "kruskal_p": 0.004576,
+      "anova_F": 3.6069,
+      "anova_p": 0.02752,
+      "significant_p_lt_0_001": false
+    },
+    "mean_r": {
+      "kruskal_H": 76.361,
+      "kruskal_p": 2.621e-17,
+      "anova_F": 38.1622,
+      "anova_p": 1.212e-16,
+      "significant_p_lt_0_001": true
+    },
+    "mean_g": {
+      "kruskal_H": 54.2843,
+      "kruskal_p": 1.63e-12,
+      "anova_F": 25.9322,
+      "anova_p": 1.113e-11,
+      "significant_p_lt_0_001": true
+    },
+    "mean_b": {
+      "kruskal_H": 7.0062,
+      "kruskal_p": 0.0301,
+      "anova_F": 4.308,
+      "anova_p": 0.01374,
+      "significant_p_lt_0_001": false
+    },
+    "intensity_std": {
+      "kruskal_H": 40.3924,
+      "kruskal_p": 1.694e-09,
+      "anova_F": 18.2387,
+      "anova_p": 1.711e-08,
+      "significant_p_lt_0_001": true
+    },
+    "dark_area_ratio": {
+      "kruskal_H": 72.6189,
+      "kruskal_p": 1.702e-16,
+      "anova_F": 40.5758,
+      "anova_p": 1.314e-17,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC1": {
+      "kruskal_H": 678.893,
+      "kruskal_p": 3.804e-148,
+      "anova_F": 1615.8122,
+      "anova_p": 1.707e-300,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC2": {
+      "kruskal_H": 556.612,
+      "kruskal_p": 1.359e-121,
+      "anova_F": 1415.2419,
+      "anova_p": 2.493e-280,
+      "significant_p_lt_0_001": true
+    },
+    "CNN_PC3": {
+      "kruskal_H": 37.633,
+      "kruskal_p": 6.731e-09,
+      "anova_F": 16.8471,
+      "anova_p": 6.536e-08,
+      "significant_p_lt_0_001": true
+    }
+  },
+  "cluster_meta": {
+    "pca_explained_variance_ratio": [
+      0.212,
+      0.1561
+    ],
+    "umap_available": false
+  }
+}
